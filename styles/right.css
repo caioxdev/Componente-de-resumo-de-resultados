@@ -1,0 +1,54 @@
+.right {
+  h1 {
+    color: var(--title-right);
+  }
+}
+
+.right {
+  .types-summary {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    gap: 20px;
+  }
+}
+
+.summary-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  font-weight: var(--weight-bold);
+  font-size: 1.2rem;
+  border-radius: 15px;
+  padding: 18px;
+}
+
+.left-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.reaction {
+  background-color: var(--color-reaction);
+}
+
+.memory {
+  background-color: var(--color-memory);
+}
+
+.verbal {
+  background-color: var(--color-verbal);
+}
+
+.visual {
+  background-color: var(--color-visual);
+}
+
+.number {
+  color: rgb(168, 162, 162);
+}

@@ -1,0 +1,113 @@
+@import url(./font.css);
+@import url(./left.css);
+@import url(./right.css);
+@import url(./button.css);
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  outline: none;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-primary: #ecf2ff;
+  --bg-left: #5e3ffc;
+  --bg-right: #ffffff;
+  --button: #303b59;
+  --hover-button: #303b59d7;
+  --active-button: #5e3ffc;
+  --title-right: #272727;
+  --color-reaction: #fff6f7;
+  --color-memory: #fffaf4;
+  --color-verbal: #f2fdf9;
+  --color-visual: #f4f4fe;
+
+  --font-primary: "HankenGrotesk", sans-serif;
+  --weight-medium: 500;
+  --weight-bold: 700;
+  --weight-extrabold: 800;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: var(--bg-primary);
+  font-family: var(--font-primary);
+  font-weight: var(--weight-medium);
+}
+
+main {
+  max-width: 1000px;
+  width: 100%;
+  display: flex;
+  background: #ffffff;
+  border-radius: 20px;
+}
+
+.left,
+.right {
+  width: 50%;
+  padding: 30px;
+}
+
+/* RESPONSIVIDADE MOBILE */
+@media (max-width: 432px) {
+  body {
+    align-items: flex-start;
+    justify-content: flex-start;
+    min-height: 100svh;
+    background-color: #fff;
+  }
+
+  main {
+    min-height: 100vsh;
+    flex-direction: column;
+    border-radius: 0;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+    padding: 20px;
+  }
+
+  /* LADO ESQUERDO */
+  .left {
+    border-radius: 0 0 40px 40px;
+
+    .texto-left {
+      width: 80%;
+    }
+  }
+
+  .circle {
+    width: 140px;
+
+    p {
+      font-size: 3rem;
+    }
+  }
+
+  /* LADO DIREITO */
+  .right {
+    padding-inline: 20px;
+
+    h1 {
+      padding-left: 0;
+    }
+  }
+
+  .summary-item {
+    width: 100%;
+  }
+
+  .btn-continue {
+    width: 100%;
+  }
+}
