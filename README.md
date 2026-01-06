@@ -46,5 +46,5 @@
 
 ---
 
-# 💻 Visualizaar
+## 💻 Visualizaar
 [Clique aqui](https://caioxdev.github.io/Componente-de-resumo-de-resultados/)
