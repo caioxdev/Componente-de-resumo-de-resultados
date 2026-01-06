@@ -43,3 +43,8 @@
 - Prática de **CSS nesting** para código mais organizado.  
 - Uso de **flexbox e grid** para layout.  
 - Experiência com **@font-face**, variáveis CSS e hover states.
+
+---
+
+# 💻 Visualizaar
+[Clique aqui](https://caioxdev.github.io/Componente-de-resumo-de-resultados/)
